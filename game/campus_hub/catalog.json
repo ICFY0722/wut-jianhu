@@ -1,0 +1,415 @@
+{
+  "schema": "whut.hub/1",
+  "title": "武理漫游",
+  "default": "NN",
+  "entries": [
+    {
+      "id": "NN",
+      "number": 1,
+      "title": "南湖北院 · 鉴湖",
+      "subtitle": "爱特楼、鉴湖路",
+      "type": "主场景 / 鉴湖出生点",
+      "scene": "res://main.tscn",
+      "mode": "default",
+      "status": "已接入",
+      "accent": "cfaf6c"
+    },
+    {
+      "id": "NS",
+      "number": 2,
+      "title": "南湖南院",
+      "subtitle": "伯乐山、智园、卓园与越园",
+      "type": "同一场景 / 南北通道",
+      "scene": "res://main.tscn",
+      "mode": "summit",
+      "status": "已接入",
+      "accent": "a7c390",
+      "alternate": {
+        "trigger": "Shift + 2",
+        "anchor": "体育馆北门",
+        "shortcut": "sport13"
+      },
+      "civil": {
+        "trigger": "Ctrl + 2",
+        "anchor": "土木工程教学实验中心",
+        "osm": 1518721470,
+        "shortcut": "east12",
+        "setback_m": 7.6,
+        "pitch_rad": 0.16
+      }
+    },
+    {
+      "id": "MW",
+      "number": 3,
+      "title": "马房山西院",
+      "subtitle": "飞马广场、腾飞楼",
+      "type": "独立片区 / 菜单切换",
+      "scene": "res://mafangshan_west.tscn",
+      "mode": "default",
+      "status": "已接入",
+      "accent": "e5af83"
+    },
+    {
+      "id": "YT",
+      "number": 4,
+      "title": "余家头",
+      "subtitle": "教学主楼、青年园",
+      "type": "独立片区 / 菜单切换",
+      "scene": "res://yujiatou/demo.tscn",
+      "mode": "default",
+      "status": "已接入",
+      "accent": "9bc1d4"
+    },
+    {
+      "id": "ME",
+      "number": 5,
+      "title": "马房山东院",
+      "subtitle": "东院体育馆、田径场",
+      "type": "独立片区 / 菜单切换",
+      "scene": "res://mafangshan_east.tscn",
+      "mode": "default",
+      "status": "已接入",
+      "accent": "94a29d"
+    },
+    {
+      "id": "MWL",
+      "number": 6,
+      "title": "西院 · 图书馆",
+      "subtitle": "红檐门廊、腾飞西路",
+      "type": "扩展外景",
+      "scene": "res://mafangshan_west_library.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "e5af83",
+      "map_parent": "MW"
+    },
+    {
+      "id": "MEF",
+      "number": 7,
+      "title": "东院 · 大门",
+      "subtitle": "大成路、档案馆、图书馆",
+      "type": "扩展外景",
+      "scene": "res://mafangshan_east_frontages.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "94a29d",
+      "map_parent": "ME"
+    },
+    {
+      "id": "YTS",
+      "number": 8,
+      "title": "余家头 · 天象馆",
+      "subtitle": "航海楼、理工二桥",
+      "type": "扩展外景",
+      "scene": "res://yujiatou_south/demo.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "9bc1d4",
+      "map_parent": "YT"
+    },
+    {
+      "id": "MEA",
+      "number": 9,
+      "title": "东院 · 弘毅楼",
+      "subtitle": "武工楼、桂竹园北路",
+      "type": "扩展外景",
+      "scene": "res://mafangshan_east_academic.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "7dd3c8",
+      "map_parent": "ME"
+    },
+    {
+      "id": "YTN",
+      "number": 10,
+      "title": "余家头 · 水运湖",
+      "subtitle": "港迪路、船池、海虹",
+      "type": "扩展外景",
+      "scene": "res://yujiatou_north/demo.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "95cfde",
+      "map_parent": "YT"
+    },
+    {
+      "id": "MWY",
+      "number": 11,
+      "title": "西院 · 逸夫楼",
+      "subtitle": "珞樱路、润章楼",
+      "type": "扩展外景",
+      "scene": "res://mafangshan_west_yifu.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "e5af83",
+      "map_parent": "MW",
+      "trigger": "Y",
+      "anchor": "w265390614"
+    },
+    {
+      "id": "NN7",
+      "number": 12,
+      "title": "鉴湖 · 学海七舍",
+      "subtitle": "珞樱路、工大路",
+      "type": "扩展外景",
+      "scene": "res://nn07.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "e8c887",
+      "map_parent": "NN",
+      "trigger": "N",
+      "anchor": "w1491801082",
+      "street_anchor": "w1491801083"
+    },
+    {
+      "id": "MEQ",
+      "number": 13,
+      "title": "东院 · 求实楼",
+      "subtitle": "南庭水景、西廊与东廊",
+      "type": "扩展外景",
+      "scene": "res://mafangshan_east_qiushi.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "efbd80",
+      "map_parent": "ME",
+      "trigger": "K",
+      "anchor": "w265392953",
+      "passages": [
+        "w479212134",
+        "w479212133"
+      ]
+    },
+    {
+      "id": "YTW",
+      "number": 14,
+      "title": "余家头 · 浅蓝看台",
+      "subtitle": "体能训练中心、活动中心",
+      "type": "扩展外景",
+      "scene": "res://yujiatou_west/demo.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "93d2eb",
+      "map_parent": "YT",
+      "trigger": "U",
+      "anchor": "w158671326",
+      "halls": [
+        "w158671326",
+        "w378270407",
+        "w378270409",
+        "w378270408",
+        "w158684084"
+      ],
+      "west_format": "whut.yt.west/0.4"
+    },
+    {
+      "id": "MEL",
+      "number": 15,
+      "title": "东院 · 实验楼街区",
+      "subtitle": "综合实验楼、后街、前庭",
+      "type": "扩展外景",
+      "scene": "res://mafangshan_east_labs.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "6cbbb9",
+      "map_parent": "ME",
+      "trigger": "T",
+      "anchor": "w265392089",
+      "trace_key": "t_long_court",
+      "portal": [
+        -103.50466,
+        0.126,
+        -376.11294
+      ],
+      "look_target": [
+        -110.58531,
+        5.213,
+        -391.53142
+      ],
+      "format": "wut.me.labs/0.5.0"
+    },
+    {
+      "id": "NN08",
+      "number": 16,
+      "title": "鉴湖 · 韵苑食堂",
+      "subtitle": "食堂门廊、学海公寓",
+      "stamp": "韵苑食堂",
+      "type": "扩展外景",
+      "scene": "res://nn08.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "f4c381",
+      "map_parent": "NN",
+      "trigger": "C",
+      "anchor": "w240587939",
+      "trace_key": "NN08",
+      "portal": [
+        -115.75,
+        0.19,
+        76.5
+      ]
+    },
+    {
+      "id": "NN09",
+      "number": 17,
+      "title": "鉴湖路 · 南段",
+      "subtitle": "沿路外形未验",
+      "stamp": "鉴湖路南段",
+      "type": "扩展外景",
+      "scene": "res://nn09.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "92d4cd",
+      "map_parent": "NN",
+      "trigger": "J",
+      "anchor": "w240453459",
+      "trace_key": "NN09",
+      "portal": [
+        -9.1,
+        0.19,
+        148.0
+      ]
+    },
+    {
+      "id": "ML07",
+      "number": 18,
+      "title": "南院 · 梅岭",
+      "subtitle": "龙韵湖、林间花道",
+      "stamp": "龙韵湖到梅岭",
+      "type": "扩展外景",
+      "scene": "res://ml07.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "efadb1",
+      "map_parent": "NS",
+      "trigger": "M",
+      "anchor": "w240495963",
+      "trace_key": "ML07",
+      "portal": [
+        -916.937,
+        0.18,
+        187.353
+      ]
+    },
+    {
+      "id": "MW04",
+      "number": 19,
+      "title": "西院 · 珞樱路北段",
+      "subtitle": "建材路口、樱花与石凳",
+      "stamp": "珞樱路北段",
+      "type": "扩展外景",
+      "scene": "res://mafangshan_west_luoying.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "ffb9b2",
+      "map_parent": "MW",
+      "trigger": "B",
+      "anchor": "w1518647173",
+      "trace_key": "MW04",
+      "portal": [
+        173.98006,
+        0.16,
+        -157.17208
+      ],
+      "meter": "558 m"
+    },
+    {
+      "id": "NG08",
+      "number": 20,
+      "title": "南院 · 雄楚北门",
+      "subtitle": "花园与地下通道",
+      "stamp": "南湖校区北门",
+      "type": "扩展外景",
+      "scene": "res://ng08.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "ffd18a",
+      "map_parent": "NS",
+      "trigger": "G",
+      "anchor": "w240617305",
+      "trace_key": "NG08",
+      "portal": [
+        -452.28066,
+        0.16,
+        144.24123
+      ],
+      "meter": "1.95 km"
+    },
+    {
+      "id": "YT05",
+      "number": 21,
+      "title": "余家头 · 雨后树影",
+      "subtitle": "交通四路西侧、观景栏",
+      "stamp": "雨后树影",
+      "type": "扩展外景",
+      "scene": "res://yujiatou_artery/demo.tscn",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "95d8df",
+      "map_parent": "YT",
+      "trigger": "P",
+      "anchor": "w387066475",
+      "trace_key": "YT05",
+      "portal": [
+        -255.76306,
+        0.192,
+        358.33134
+      ],
+      "meter": "278 m"
+    },
+    {
+      "id": "ME06",
+      "title": "东院 · 机电楼",
+      "subtitle": "青瓦长廊、实验楼北庭",
+      "stamp": "青瓦长廊",
+      "type": "扩展外景",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "7cc5b6",
+      "scene": "res://mafangshan_east_forum.tscn",
+      "map_parent": "ME",
+      "trigger": "V",
+      "anchor": "w264580780",
+      "trace_key": "glazed_eaves_to_arc",
+      "portal": [
+        112.379921,
+        0.124,
+        61.03679
+      ],
+      "look_target": [
+        130.332273,
+        7.564,
+        41.264723
+      ],
+      "format": "wut.me.forum/0.6.0",
+      "meter": "1,421 m",
+      "number": 22
+    },
+    {
+      "id": "ME07",
+      "title": "东院 · 水泥混凝土实验楼",
+      "subtitle": "弧廊、门厅、林荫小院",
+      "stamp": "水泥楼",
+      "type": "扩展外景",
+      "mode": "local_arrival",
+      "status": "已接入",
+      "accent": "e9be84",
+      "scene": "res://mafangshan_east_arch.tscn",
+      "map_parent": "ME",
+      "trigger": "E",
+      "anchor": "w265391739",
+      "trace_key": "arc_to_lime_court",
+      "portal": [
+        -35.883132,
+        0.12,
+        -531.013369
+      ],
+      "look_target": [
+        -34.825174,
+        3.216,
+        -538.584058
+      ],
+      "format": "wut.me.arch/0.7.0",
+      "meter": "393 m",
+      "number": 23
+    }
+  ]
+}

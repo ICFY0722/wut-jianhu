@@ -1,0 +1,26 @@
+武理漫游 · 鉴湖  |  JD2W-R2  |  Windows x64 试玩版
+
+1. 将整个 WUT-Jianhu-JD2W-R2 文件夹解压到本地可写目录。保留 inputs 里的 ZIP 原样。
+2. 确认已安装 64 位 Python 3.12 或更高版本。试玩包自带校验过的 Godot 4.8 标准版。
+3. 双击 Play.cmd。首次启动会校验文件、导入资源、检查本机 Vulkan Forward+，请等待游戏总图出现。
+4. 按主键盘数字 1 进入南湖北院 · 鉴湖。WASD 移动，鼠标环视，Shift 跑步，空格跳跃。
+5. F2 返回总图。选中游戏窗口后按 Alt+F4 关闭游戏。
+
+首次游玩
+  鉴湖北岸    按 M 再按 5。向前走一小步，到许渺身边按 F，按 1 或 2 选择。
+  鉴三教学楼  按 M 再按 7。绕过花坛向左走，经过蓝顶车棚，找“北教三”字下亮窗下方的窄门。
+              靠近后按 E，等门滑开，按 W 走入，按 S 原路退回，再按 E 关门。
+  路线图文    打开 docs/ROUTE.md 或访问 https://github.com/ICFY0722/wut-jianhu/blob/v0.1.0-jd2w-r2/docs/ROUTE.md
+
+需要原生 Windows x64、支持 Vulkan Forward+ 的显卡与驱动。系统临时盘至少留出 2 GiB。
+每次启动使用新会话，进度不跨局继承。运行和照片目录位于当前用户的本地临时目录。
+若启动失败，请先看窗口提示。清理缓存后可双击 Rebuild.cmd 在新目录重新验收。
+清理临时文件可能删除相册照片。请提前备份。不要将个人资格文件、存档或日志上传至 GitHub。
+
+如果你从 GitHub 的 Code 或 Source code 下载源码，需另取 Release 里的 Windows 试玩包。
+仓库中的 game 可供修改，直接在编辑器按 F5 运行基础工程。JD2W-R2 的附加互动请用 Play.cmd。
+下载 https://github.com/ICFY0722/wut-jianhu/releases/tag/v0.1.0-jd2w-r2
+
+这是非官方校园探索作品。教学楼内为游戏设计，场景不能用于现实导航。
+软件代码采用 MIT，原创美术和音乐采用 CC BY 4.0。地图数据 © OpenStreetMap contributors，ODbL 1.0。
+项目、代码、地图、字体、引擎与第三方许可见 LICENSE、NOTICE.md 和 LICENSES 文件夹。

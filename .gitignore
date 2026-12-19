@@ -1,0 +1,45 @@
+# Editor state, imported resources, native draw caches
+.godot/
+.import/
+.mono/
+NVIDIA Corporation/
+shader_cache/
+*.tmp
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Workspaces, local launch receipts, dependencies, backups and exports
+/inputs/
+/local/
+/build/
+/dist/
+/.tools/
+/.cache/
+JD2WQ-*/
+JD2W-play-sessions/
+app_userdata/
+jd2w-native-qualification.json
+*.log
+*.pck
+*.exe
+*.dll
+*.dmp
+*.zip
+*.7z
+*.bak
+*.save
+*.sav
+*.key
+*.pem
+*.pfx
+*.p12
+*.keystore
+.env
+.env.*
+export_credentials.cfg

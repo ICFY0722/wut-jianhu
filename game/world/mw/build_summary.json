@@ -1,0 +1,36 @@
+{
+  "landmarks": 4,
+  "building_footprints": 43,
+  "role_counts": {
+    "admin": 1,
+    "hall": 1,
+    "library": 3,
+    "lab": 1,
+    "context": 37
+  },
+  "road_centerlines": 7,
+  "road_clipped_lengths_m": {
+    "w99295635": 383.88,
+    "w240453474": 249.07,
+    "w240453475": 144.99,
+    "w1518647172": 256.22,
+    "w240453480": 125.89,
+    "w240453481": 109.08,
+    "w240453472": 90.81
+  },
+  "modelled_play_area_m2": 65142.0,
+  "props": {
+    "hedge_tip": 73,
+    "bush": 29,
+    "cypress": 35,
+    "camphor": 88,
+    "zelkova": 26
+  },
+  "wall_boxes": 371,
+  "ground_triangles": 6,
+  "surface_triangles": {
+    "0": 4066,
+    "1": 288,
+    "2": 180506
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "schema": "whut.w04/1",
+  "way": "w265390614",
+  "scene": "MWY",
+  "compatible_hub_sha256": [
+    "43c11e102fe8d2c91c48b7581aba2bc18fa6955f5ea3ab05679bb7f5e6c10c2e",
+    "f3f7538a8b69e79d1a9109a2414183f6d1bab3a4eb4f9e5ef3c861a91ec73c66"
+  ],
+  "original": {
+    "addons/wut_mw_yifu/delta.json": "8e670b1ebf1de8488f2657862ca4f20eade7c75e64b78df5999947ba0a89525c",
+    "addons/wut_mw_library/scene.json": "6ccd770c5e3dc9dad3e03d401b39fd7c3c2556fecb637d93053247bf787e8576",
+    "addons/wut_mw_yifu/yifu_body.glb": "18762b30225aafda56b9102422301adf6e46c93ae1defbc1b92a5c41310c0615",
+    "addons/wut_mw_yifu/yifu_fittings.glb": "ba09925d756581ce2fecb502b18d4e62f8bf7b7864732d14fb247a1d8a29a495"
+  },
+  "visual_swaps": {
+    "addons/wut_mw_yifu/yifu_body.glb": {
+      "path": "addons/wut_mw_w04/yifu_body_w04.glb",
+      "sha256": "8054b6d4a2005f2200f73c606d5203cc6b79369a9f826efe12c602e417101070"
+    },
+    "addons/wut_mw_yifu/yifu_fittings.glb": {
+      "path": "addons/wut_mw_w04/yifu_fittings_w04.glb",
+      "sha256": "9031fd618ed981989dad096bba82a1a7d4c72cf58d3cdebe338465adec89bfb3"
+    }
+  },
+  "cut_boxes_frame": [
+    [
+      [
+        -1.344,
+        -0.013,
+        -0.975
+      ],
+      [
+        1.344,
+        2.989,
+        1.511
+      ]
+    ],
+    [
+      [
+        -3.63,
+        -0.03,
+        3.392
+      ],
+      [
+        -2.91,
+        6.511,
+        4.184
+      ]
+    ],
+    [
+      [
+        2.91,
+        -0.03,
+        3.392
+      ],
+      [
+        3.63,
+        6.511,
+        4.184
+      ]
+    ]
+  ],
+  "collision": [
+    {
+      "baseline_row": 42,
+      "before": [
+        [
+          229.26,
+          17.179,
+          -144.0315
+        ],
+        [
+          19.88741,
+          34.358,
+          0.16
+        ],
+        0.225117
+      ],
+      "replace": [
+        [
+          229.92098951932448,
+          17.179,
+          -144.1828656100446
+        ],
+        [
+          18.53121135295599,
+          34.358,
+          0.16
+        ],
+        0.225117
+      ],
+      "append": [
+        [
+          [
+            220.22818411418638,
+            18.661499999999997,
+            -141.96322768796122
+          ],
+          [
+            1.3561986470440104,
+            31.392999999999997,
+            0.16
+          ],
+          0.225117
+        ]
+      ]
+    },
+    {
+      "baseline_row": 43,
+      "before": [
+        [
+          211.8235,
+          17.179,
+          -138.025
+        ],
+        [
+          17.34864,
+          34.358,
+          0.16
+        ],
+        0.4541051
+      ],
+      "replace": [
+        [
+          211.2141237055319,
+          17.179,
+          -137.727546278537
+        ],
+        [
+          15.992442101945537,
+          34.358,
+          0.16
+        ],
+        0.4541051
+      ],
+      "append": [
+        [
+          [
+            219.00933557868598,
+            18.661499999999997,
+            -141.5326086058896
+          ],
+          [
+            1.3561978980544627,
+            31.392999999999997,
+            0.16
+          ],
+          0.4541051
+        ]
+      ]
+    },
+    {
+      "baseline_row": 46,
+      "before": [
+        [
+          219.78221,
+          2.985,
+          -141.28527
+        ],
+        [
+          5.79,
+          5.967,
+          0.51
+        ],
+        0.3396111
+      ],
+      "replace": [
+        [
+          217.79508304875856,
+          2.985,
+          -140.5832192896186
+        ],
+        [
+          1.5750035728142706,
+          5.967,
+          0.51
+        ],
+        0.3396111
+      ],
+      "append": [
+        [
+          [
+            221.76934031999252,
+            2.985,
+            -141.98732190055904
+          ],
+          [
+            1.5749964271843477,
+            5.967,
+            0.51
+          ],
+          0.3396111
+        ],
+        [
+          [
+            219.7822133687511,
+            4.466749999999999,
+            -141.28527119017764
+          ],
+          [
+            2.6400000000013817,
+            3.0035,
+            0.51
+          ],
+          0.3396111
+        ]
+      ]
+    }
+  ],
+  "origin_local_xz": [
+    219.594,
+    -141.818
+  ],
+  "yaw": 0.33961212310984484,
+  "tangent_xz": [
+    0.942883946543306,
+    -0.3331213943158261
+  ],
+  "normal_xz": [
+    0.3331213943158261,
+    0.942883946543306
+  ],
+  "door_plane": 0.82,
+  "full_clear_width_game_m": 2.64,
+  "clear_head_height_game_m": 2.965,
+  "nominal_foyer_sector_m": [
+    5.6,
+    6.2,
+    3.72
+  ],
+  "factory_game_foyer": true,
+  "actual_route_above_ground": true,
+  "notice": "South exterior opening follows evidence. The street lips, door motion and limited first-floor foyer are interpretive. No north wall or interior lab/auditorium.",
+  "osm_attribution": "© OpenStreetMap contributors",
+  "osm_license": "https://opendatacommons.org/licenses/odbl/1-0/"
+}

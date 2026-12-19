@@ -1,0 +1,211 @@
+{
+  "format": "WHUT.OpenWorld/source-layer-v1",
+  "version": "Hub36-Optional-Campus-Trial",
+  "requires": {
+    "archive": "WUT-Hub36-Libraries-and-Garden-Source-Trial.zip",
+    "sha256": "7621e551f0609544c9d2c1ce6c0492896badc7897bbdfbdceb517a556f7b9cd2",
+    "project": "game/project.godot",
+    "clean_copy": true
+  },
+  "default_enabled": false,
+  "main_run_args": "-- --fm01 --c07-east-run --y03-paired --wg01",
+  "contents": [
+    {
+      "key": 3,
+      "flag": "--fm01",
+      "name": "马房山西院 · 飞马广场喷水"
+    },
+    {
+      "key": 4,
+      "flag": "--y03-paired",
+      "name": "余家头教学主楼 · 双入口"
+    },
+    {
+      "key": 5,
+      "flag": "--c07-east-run",
+      "name": "马房山东院 · 岑杉田径场支线"
+    },
+    {
+      "key": 9,
+      "flag": "--wg01",
+      "name": "马房山东院武工楼 · 短门厅"
+    }
+  ],
+  "changes_to_existing_files": [
+    "game/addons/wut_me_academic/academic_play.gd",
+    "game/project.godot",
+    "game/yujiatou/central_entry.gd"
+  ],
+  "files": {
+    "game/addons/wut_me_academic/academic_play.gd": {
+      "bytes": 8572,
+      "sha256": "de5ec663c58bf8e58801e362a74a1fbb7cfb8f53485e1ff354e7f70dd0847740",
+      "baseline_sha256": "030f8f082b6e4910caccf817f90c7b249882e2318ea11634b1a2bf5f98a1fa6d"
+    },
+    "game/addons/wut_me_academic/wg01.gd": {
+      "bytes": 12816,
+      "sha256": "478d46c832c0a7da2fa3a211eb3d49b52988b83f71dda85210de8f2b07b8afb3",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_me_academic/wg01.glb": {
+      "bytes": 308724,
+      "sha256": "e7e63cdc38a1a2ae80e560698ab750750a8bf2c213f4f64f4deb07933a62d856",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_me_academic/wg01.glb.import": {
+      "bytes": 1150,
+      "sha256": "b0a6aa650f61164e9b34c1526d34226234aaf2bbf03571d1c7cb9f0164dc77f4",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_me_academic/wg01.json": {
+      "bytes": 6710,
+      "sha256": "eae2b220bd58e07ba6ba493b16bbf3b7193a11bf7c16f792cc82cb47ded8a6f7",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/FONT-NOTICE.txt": {
+      "bytes": 14893,
+      "sha256": "81efa24313198829167033cb874fcc7cdf4ea5b8bcab6818dfe641296734d9a0",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/Practice-SC.otf": {
+      "bytes": 44268,
+      "sha256": "2e9793de5721b8749b575ebfbdc7aa3988fc784c35c1ce97ff8a5c6b1eaa8b07",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/Practice-SC.otf.import": {
+      "bytes": 781,
+      "sha256": "06fb17efe580c1299cfe0d4038a493ced4ebd26980113c277aa076f2b0f9b6e0",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/boot.gd": {
+      "bytes": 1776,
+      "sha256": "4b4288ccd284132297bfba8b9d4cfa63ea27ee2d88fdc4124c88bc0ae95090f6",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/boot.gd.uid": {
+      "bytes": 20,
+      "sha256": "75abb970cb00d3470e8ee504081357ce8abe1e76c61b88087063c5fe78bd613e",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/censhan.gd": {
+      "bytes": 14227,
+      "sha256": "1c7a5e865ebf9908024e82194b56089ab328afcbe060101bf680f5bb85f08073",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/censhan.gd.uid": {
+      "bytes": 20,
+      "sha256": "1c13d521b4a44fd8a3a8c844bbc4d608d8f60043e1574f7a5174cd22d431469a",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/driver.gd": {
+      "bytes": 2358,
+      "sha256": "503bae0a7b6642fd6ea2a15dcc70643a662d26228d0483010df03e372ee04312",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/driver.gd.uid": {
+      "bytes": 19,
+      "sha256": "55e9e76445f0bb1bb627dec432b04f4f309a090dbfb8a9515b35a1a73a0fb8e5",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/eleven.gd": {
+      "bytes": 20810,
+      "sha256": "bca2f2e325b91c0c043b6def8ed583cf79b35a76e64f7c29da21214d6dd85ea1",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/eleven.gd.uid": {
+      "bytes": 20,
+      "sha256": "d1bb23c08f093dec4b2bb0f7595210877dc8e9c76dcdfbe8da91ce27017e169a",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/floor_map.gd": {
+      "bytes": 5429,
+      "sha256": "7ceb8f305c8beea03fdc9a9396ada53a6f782435b70ab6d7b4f487dcaf627f32",
+      "baseline_sha256": null
+    },
+    "game/addons/wut_optional_c07/floor_map.gd.uid": {
+      "bytes": 19,
+      "sha256": "e843f7789035528fe37d03448ffc69631a42b9b5034fcc81cf22ed46e5ccead4",
+      "baseline_sha256": null
+    },
+    "game/fm01_trial/bridge.gd": {
+      "bytes": 988,
+      "sha256": "97e08987ab434168b099815eb0b9a9d017c2501104ba897df81c39f9f182e081",
+      "baseline_sha256": null
+    },
+    "game/fm01_trial/bridge.gd.uid": {
+      "bytes": 20,
+      "sha256": "2b5cf7f9de320272a8a92f3e8151bdb42995111fba397de104e0c04fee27af55",
+      "baseline_sha256": null
+    },
+    "game/fm01_trial/flow.gdshader": {
+      "bytes": 1186,
+      "sha256": "b122379ec60a13a7da8054d113cfb87c0077ba59f7c04bc0769c399247ca2b35",
+      "baseline_sha256": null
+    },
+    "game/fm01_trial/flow.gdshader.uid": {
+      "bytes": 20,
+      "sha256": "a6b339e8675c75aa103c35a33674a89613ddc0b27ada978893c0e7432f978fc7",
+      "baseline_sha256": null
+    },
+    "game/fm01_trial/plaza.gd": {
+      "bytes": 7321,
+      "sha256": "7429922a065b22b556954de710e88cb3334954ff0adcbfff1343673b0d57be3e",
+      "baseline_sha256": null
+    },
+    "game/fm01_trial/plaza.gd.uid": {
+      "bytes": 20,
+      "sha256": "dd83d5f3ab6299233f9cbc2ba5b0444bc622a9ea0daead9b071271145ff65768",
+      "baseline_sha256": null
+    },
+    "game/fm01_trial/register.gd": {
+      "bytes": 1099,
+      "sha256": "b592a337eabdc62eb06088b8b4c0eac81ad19b27888d7db81006e6af4567f8aa",
+      "baseline_sha256": null
+    },
+    "game/fm01_trial/register.gd.uid": {
+      "bytes": 20,
+      "sha256": "774417384411baf5742402b30eff71fa0ef741a9a34a7499c4112c6d9d8f5106",
+      "baseline_sha256": null
+    },
+    "game/project.godot": {
+      "bytes": 1686,
+      "sha256": "f5dcffe4dc3287e316904cc9ab3d06f9d4d2e80c41c5c21a35c6f1322cafade6",
+      "baseline_sha256": "a96457317a20d62f992070f080c41835c8176c666985d01cecd98fca96742e8e"
+    },
+    "game/yujiatou/central_entry.gd": {
+      "bytes": 21319,
+      "sha256": "23efb060889c1151f1253edf46dd0b75fd0116ab673b962901aa6b56ea179a08",
+      "baseline_sha256": "cc3d9d4a2a77720c52c6b2b15bdc27ac1510aab648b4669bc0275c536281abdc"
+    },
+    "game/yujiatou/central_main_y03b.glb": {
+      "bytes": 6522104,
+      "sha256": "d1c98bc2f9b1390dc0771ffbafa810145cf108c6a8736abafc216bf1b15a37f2",
+      "baseline_sha256": null
+    },
+    "game/yujiatou/central_main_y03b.glb.import": {
+      "bytes": 1175,
+      "sha256": "3ee9ee2a7d96a078f13d1e9ee9c0b305ddd9f0fbf0186a73b74c3f4eb503a58a",
+      "baseline_sha256": null
+    }
+  },
+  "readme": {
+    "path": "README.zh-CN.txt",
+    "sha256": "a767c3d7a84153b4fb895cb3fb89ffcbd4826713ddda96f355374c034dc37e26"
+  },
+  "verification": {
+    "engine": "Linux, Godot 4.7.2 headless, Jolt 60 Hz",
+    "all_disabled_matches_stock": true,
+    "optional_flags_tested_independently": true,
+    "dry_checks": {
+      "season_native": 41,
+      "off": 15,
+      "stock": 15,
+      "fm": 15,
+      "c07": 15,
+      "all": 15,
+      "complete_c07": 133,
+      "fresh": 16
+    },
+    "test_limits": "No Windows or GPU/Forward+ visual or frame rate verification. C07 data are in the current play process only."
+  }
+}

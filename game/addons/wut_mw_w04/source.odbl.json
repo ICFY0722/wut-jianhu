@@ -1,0 +1,15 @@
+{
+  "notice": "© OpenStreetMap contributors, licensed under Open Data Commons Open Database License v1.0; not survey data",
+  "rights": "https://www.openstreetmap.org/copyright",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "publication": "Geofabrik Hubei regional OpenStreetMap extract, seq 874, 2026-12-13T21:20:59Z, digest of snapshot 0a86ff7f0c5a39d9c5b8f0e0a463e964091b74b5a1a5bdc807350273d56c1ef0",
+  "source_way": 265390614,
+  "projected_game_outline_xz": [[460.053,-1158.232],[475.594,-1165.818],[494.926,-1170.245],[493.701,-1186.732],[471.534,-1185.908],[468.005,-1185.195],[449.686,-1173.132],[460.053,-1158.232]],
+  "other_way_ids_for_orientation_only": [265390610,99296562,99296566,99296396],
+  "south_axis_local_game_xz": [219.594,-141.818],
+  "west_game_offset_xz": [256,-1024],
+  "latitude_approx": 30.524706575,
+  "longitude_approx": 114.345713297,
+  "world_outward_bearing_deg_approx": 173.314,
+  "street_frame_checkpoint_n_m": [12.55,4.53,2.44]
+}

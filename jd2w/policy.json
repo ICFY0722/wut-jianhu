@@ -1,0 +1,1317 @@
+{
+  "base": "dac1e2fab9bc8e1446bd6cc3c8456a786502f416b8d94747eb7f45d8edca1dac",
+  "engine": "282e94c68452b889e85f8ce42bc08ddc3bab8fce0633c567ddd4856c02e1942a",
+  "extra_sidecars": {
+    "addons/wut_c03/photographer.gd.uid": "engine-generated-random-uid",
+    "addons/wut_c04/Shore-SC.otf.import": "20062813bb06287a423a1e78b21526b0a374fe688bd645465559cb2a96bf5eb3",
+    "addons/wut_c04/shore.gd.uid": "engine-generated-random-uid",
+    "addons/wut_c05/yard_hand.glb.import": "a72c28cb42e0c30259146db78b9758158f530056cab9edc723313b63792c9253",
+    "addons/wut_c05/yard_swap.gd.uid": "engine-generated-random-uid",
+    "addons/wut_c06/Page-SC.otf.import": "2efb5b5ed1e994567bf5e77d99979bd751c183cf67ad7edba44a60e7ff6a54b4",
+    "addons/wut_c06/next_page.gd.uid": "engine-generated-random-uid",
+    "addons/wut_c06/student_next.glb.import": "e643fb76219fb2654ed55ab58efe7b81e2735fce9ff4284f627385127a5c331d",
+    "addons/wut_cast_c01/routes.gd.uid": "engine-generated-random-uid",
+    "addons/wut_gate2/gate2_exterior.glb.import": "30003383fb54fc7f232619929a819b807baa4642b49fc612075d63b206bfe2f7",
+    "addons/wut_gate2/mount.gd.uid": "engine-generated-random-uid",
+    "addons/wut_lx01/LXShell.glb.import": "79e551089fff7f05275769724dd08a355a060304f0accc64cbbc395537fe5645",
+    "addons/wut_lx01/lx01.gd.uid": "engine-generated-random-uid",
+    "addons/wut_me_academic/wg01.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/bloom.gdshader.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/crossing.glb.import": "fcae8c9b2ebb155a114c99f3785200ecc203037987ae2636425eeb926a640e3a",
+    "addons/wut_ml07/frontages.glb.import": "444f969d1b122ba7cb7c07b50a2fe9ba6b48883976fe9c9f96aebb856dbe918a",
+    "addons/wut_ml07/gongfen.glb.import": "44cb98bc2f987378571dee4cbd9adafd823a0b799db50abf95ab87aed0d07558",
+    "addons/wut_ml07/gongfen.svg.import": "fc49eb5230d81ccf19431c1df608bbcb80c149ed7e729c04b2ef34c3fc87a88b",
+    "addons/wut_ml07/lighting.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/lve.glb.import": "7fd10593db250130ce61c4aa21b5bb34a5bb6f30ab580fb082754de61753b172",
+    "addons/wut_ml07/lve.svg.import": "f523489b5a83bba2038ae9cfcc60d696100dd2141cd916a8f088561b059dc8e4",
+    "addons/wut_ml07/map.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/markers.glb.import": "8039ddcab5a73bbe4247b92c495814c4dd9c8a63a0ef8aa690486dcab7dd5d9d",
+    "addons/wut_ml07/player.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/scene.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/site.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/steps.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/terrain.glb.import": "2196698272b06d12d0bfbb9ff31b66e0c4cee8a7c64db148b196ffbf6d73a98e",
+    "addons/wut_ml07/walk.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ml07/yulan.glb.import": "e4877bbbc1094a0c226bb9de7f6206ca065fd734121e8624650c10416a96d8cd",
+    "addons/wut_ml07/yulan.svg.import": "d833a1a31510f4040cfff447da1c873ead26e178b743631c62f6a7b5cf3f70c3",
+    "addons/wut_mw_yifu/w05_apron.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ng08/approach.glb.import": "071ae0c6e96dc261435cec5450a937fde1a818e0aecbd5ed9d8f89773f573fb8",
+    "addons/wut_ng08/map.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ng08/player.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ng08/scene.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ng08/site.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ng08/steps.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ng08/walk.gd.uid": "engine-generated-random-uid",
+    "addons/wut_ng08/xiongchu.glb.import": "1a86d26d135d9bd8791d8aee37345f7258500688e23de1538d4bec8ffb8ebd6b",
+    "addons/wut_nn08/backdrop.glb.import": "c658ac934e169a1c67e420a0fed8ee18ef5e683d13bbb63914a5b639eeb7e9fe",
+    "addons/wut_nn08/courtyard.glb.import": "0e91b797c5e6431fc3a040dda7db3489bc7282f3d7c9da6f53f20e953ba518fb",
+    "addons/wut_nn08/grain.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn08/map.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn08/scene.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn08/site.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn08/walk.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn09/grain.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn09/map.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn09/scene.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn09/site.gd.uid": "engine-generated-random-uid",
+    "addons/wut_nn09/south.glb.import": "fb5fd8bd4f0be53d275d44b7ffc72247e87c1e51e64561ca87a3218e4e698b1f",
+    "addons/wut_nn09/walk.gd.uid": "engine-generated-random-uid",
+    "scripts/library_entry.gd.uid": "engine-generated-random-uid",
+    "yujiatou_artery/distant_eaves.glb.import": "e1574872a97290f209e79a13bb804a9cdcea0778b8be59b2a36afadc2dcad7d5",
+    "yujiatou_artery/guide.gd.uid": "engine-generated-random-uid",
+    "yujiatou_artery/route.gd.uid": "engine-generated-random-uid",
+    "yujiatou_artery/shade_lane.glb.import": "37d5ac575472c41ce88239297c9ceecab1f5e790d127a2ccf9e345ceb28e87d4",
+    "yujiatou_artery/site.gd.uid": "engine-generated-random-uid",
+    "yujiatou_artery/walk.gd.uid": "engine-generated-random-uid",
+    "yujiatou_west/Westwalk.otf.import": "c08bbe013e6e1c4e95aca763ee908d0cfc30a8e863e0e4264272149f16fb109d",
+    "yujiatou_west/courts_west.glb.import": "bf14e90a52f864734bf9bcb113384ba2a2dd171ae7b4401f5063499889743599",
+    "yujiatou_west/grandstand.glb.import": "af2e2b173c5dbbb8a61c6967a3ba7d78a96b0e227488deb5c157c0911275dcb4",
+    "yujiatou_west/guide.gd.uid": "engine-generated-random-uid",
+    "yujiatou_west/hall_link.gd.uid": "engine-generated-random-uid",
+    "yujiatou_west/net.gdshader.uid": "engine-generated-random-uid",
+    "yujiatou_west/oval.glb.import": "6f4dbcd484fa44fa3a13ec63f800f728e0a04b5cdb6eb90e069985d9cb058dfa",
+    "yujiatou_west/promenade.glb.import": "3f6d95f49735882f75c056e8b0e1902ff2a92f7c5e39b4069727a2e1afbc689d",
+    "yujiatou_west/route.gd.uid": "engine-generated-random-uid",
+    "yujiatou_west/seam.gd.uid": "engine-generated-random-uid",
+    "yujiatou_west/seam_park.glb.import": "4106799130c9991c854555472dae2496074720e563f0c4ef7a0edb8ef14a7e9e",
+    "yujiatou_west/seam_track.glb.import": "e81f35bb0b3e695d72ed92e02729d06d06223c277f7043e3d85f7aee5e397006",
+    "yujiatou_west/site.gd.uid": "engine-generated-random-uid",
+    "yujiatou_west/south_link.gd.uid": "engine-generated-random-uid",
+    "yujiatou_west/w158671326.glb.import": "7b8bb65190b04efb4d2e163f36a9319f43840dfa5bcb7292483f6b59e1273428",
+    "yujiatou_west/w158684084.glb.import": "c4d7dad40756b8d5e8af45a2a64a3dcae366e7154866de7fd76f23a47c35de4c",
+    "yujiatou_west/w378270407.glb.import": "4111bee72a4c88aff9990d8d5bf9d800adde603e071beddff17c42677141df83",
+    "yujiatou_west/w378270408.glb.import": "259988d943f114a46b8aaf6eb0c0a2c00bdcbe83051430c48f8f16bc28112267",
+    "yujiatou_west/w378270409.glb.import": "675cc04977000b4c6af5c672399f5858445b743103f4cdf040315ab95e2f4ce9",
+    "yujiatou_west/walk.gd.uid": "engine-generated-random-uid",
+    "yujiatou_west/west.gdshader.uid": "engine-generated-random-uid",
+    "yujiatou_west/west_roads.glb.import": "0e9c7d0e3b1c0ca71f7712e18eebc40111d61791c9e03afcc613623e026e22bc"
+  },
+  "lane": "linux48-cold-two-story/1",
+  "material": {
+    "addons/wut_mw/scene.gd": "008af245e46e0a216bf4daddf5f1c7f4122ed6cbe32870c7e61c5d25a075484b",
+    "addons/wut_mw/site.gd": "74b7ab48dc41bbf684693ca81aeca7bf04715d9164895c1d3672d0a1ccee0b2a",
+    "addons/wut_mw_hall/W01SideHall.otf": "03361dc416bb7d875a6e35dd79a12ed8815703c014fad994648a9f13d05c9820",
+    "addons/wut_mw_hall/echo.glb": "3ddd462957922ec9a2bde45c00ccb2da23888ab0bbe045117128235833d12de5",
+    "addons/wut_mw_hall/side_entry.gd": "80d484cb182d43b5edc6e20054a217bbb2c07c702a87f7587bb70d252e7eaca1",
+    "art/site/boxue_library.glb": "78cb3bc8550edef8fe333d29420252fe7406a7f23d80e0b050ea07b5e95e6591",
+    "art/site/mw_civic.glb": "18e3154e1bed8392125b1f80c8678e7bc3efac6d931dc97902ec2d85aa217728",
+    "art/site/mw_detail.glb": "6fca4a9000e264a18bb164be22e1c22d2ca3a4761d6e872ec4f2dbce86937db4",
+    "art/site/mw_routes.glb": "556021afd3390e9edd8c347e3a04ad36935665737a81e371ea5346409d6ee06c",
+    "campus_hub/Hub-Sans.otf": "451dfc5373fa782b4e5d4327f30280df6b1214b0c147e434d0e5c5b77ba16261",
+    "campus_hub/Trail-SC.otf": "b6016036b234e7a63f91757d4e1406decbcc5f1ecf533860d2c38790816eef79",
+    "campus_hub/router.gd": "3cf0f7f572114e48a21a203aa8a2e8033c05d4e31e3c597f149b885391954061",
+    "mafangshan_west.tscn": "18f34bf175579d7256d62be8bc42293e10abf7e48e4ffcabce078fc6d8109bb3",
+    "main.tscn": "6d803521605e4be15a6f29d825fb8809c49cfd14c1f0caef0bee72e550c283cd",
+    "project.godot": "f5dcffe4dc3287e316904cc9ab3d06f9d4d2e80c41c5c21a35c6f1322cafade6",
+    "scripts/explorer.gd": "281b19db416614962874cf194ec5e065306fcf3fa1c251d06d3f6d1727fcb292",
+    "scripts/guide.gd": "0a323d74cefb15281b9535aa62e61ee6aeef1901c4040bf457c6e5a6d5d25667",
+    "scripts/library_entry.gd": "af82b98b2ac9082e19efcd09bef639b55d82c794631d9036d4c261c5debf9815",
+    "scripts/main.gd": "ad52d9ad33fef4bba38485b89465dc308a3e744f172e94bf65dadebf1bdab0f6",
+    "story_c01/Afterword-SC.otf": "539dc733a7fc6264474e7e006210ea143a4c7273d60f99e730d0ad54d770e2d1",
+    "story_c01/Evening-SC.otf": "acaac76b654ed2ac307cd201912d501d0a82684d4e082d3d9baedc8c68311b81",
+    "story_c01/afterword.gd": "47f89aeb67df14376ea4abcc5e0ebc1cfd0e45bb10199c84adaec17b95f711d0",
+    "story_c01/encounter.gd": "25ddb14aea2f9dd19abc2783a09eb06d9c58b9999f91525e2d6fa61009ac0328",
+    "ui/campus.ttf": "01fdb13963ce350e30428ad982e1d61b4e6afab16609407d41f62c9737e8ff94",
+    "world/layout.json": "c70b260af6361f5350b1e305d8cda7521d13c4086c1c6bc59166ea16660e01f5",
+    "world/mw/scene.json": "fb597e9ec8af386d56500f0a850fefb32b2f0d96e284b93499345af4e0b7c407",
+    "yujiatou_north/waterline.otf": "f97e5dc657c0e87e05e214fe69bf6ab68d81207918c93354cb77d22fea2d537b"
+  },
+  "ref": "97d92715c762f19c8c6b6be3211dfaa906fd9a89c52eae15401b99e5712f949e",
+  "signed_delta": {
+    "addons/wut_crowd_c02/ball.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "666c003f77991263b5308536ffbd9270be51276bbb4532f528cdf6a2d409f9ca",
+      "old": "e6dd523311c4701ce0f519f6a645a436c15efdd493788b0913c1754ba0e9075e"
+    },
+    "addons/wut_crowd_c02/lit.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "35ca9244837aa775b630b9288225b85cd248382048e7b1a9219e0fd7784bf65e",
+      "old": "23379f9ac0654a3eca2d4265604decd1067b496151c3271fe94e9a642c16e744"
+    },
+    "addons/wut_crowd_c02/press.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "40bc9884ef64a080b893de4b9e499ece0b8b1b832c59394be18080dbad609179",
+      "old": "99ffc77e322cde6590ed4a30bd3685f28348a14ab9589831763dfa8cba5d7e80"
+    },
+    "addons/wut_crowd_c02/radio.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "4388e7776519c00e81c3ef8845d6a28596a85339086b3e4d802362eb7ddfddc4",
+      "old": "45c7b2d458ca60da7ccf53c308940a0ff1ead802be1a971971b8482bec144ce4"
+    },
+    "addons/wut_crowd_c02/studio.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "51566402ba161ec894d2ce8b546078a2f3d5942527f01c9132d7c3df4ecf41ff",
+      "old": "879137e2d30bbde84765150c79b518cc9dfecdd88ef33ce61167a90491920c9c"
+    },
+    "addons/wut_crowd_c02/track.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "4e528fddf29b76de8c1d9972fd7f5bffb33b07970697db3a9a6a687fa23c3d59",
+      "old": "07fae799d0e2095546e74b5a2ca1b89ab863747f855d0b279076db4c384aa004"
+    },
+    "addons/wut_me/gym_porch.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "c10835ee56ed9eee18c6f9a9bf5bced868562a5cdb75f0e61e55928a32e3768e",
+      "old": "c4f8e5ca09e50ab1ef4e54a2811d44f66db96a628b60f9e310982196f9dac015"
+    },
+    "addons/wut_me/mafangshan_east.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "6687207da34e15ced38386877938691c507cc039a3d76f5b521332f08f4edfdd",
+      "old": "77841302174deb708c7794270e64f283dc50e2a812fa5fe2cf5905d7e865cd17"
+    },
+    "addons/wut_me/mafangshan_east_ME leaf camphor.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "0a8cd6e832d3783995b0d143d61a66e08a7cdc0608fef411210f772b344714ce",
+      "old": "2663a162d5a6a168e4e8938ca1ed0b61a4e0830014cce86eb97f6e36f49e67b8"
+    },
+    "addons/wut_me/mafangshan_east_ME leaf cedar.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "af9188160896a746acf6209ab03fd11ea31f216b02930d401c96e627a4eefd76",
+      "old": "d82c03ab35480d39bd550f9a747f710b070283b70b3ce3e40df806726cbf0a8f"
+    },
+    "addons/wut_me/me_camphor.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "ac9583f8769ccec4f260309cfa47cf08912700696276907afc4a44f50d564b99",
+      "old": "b6fbbea5376f1633e4eb7f8dd1e5c714f48fa2caf0e0e495b9fad9564100367d"
+    },
+    "addons/wut_me/me_cedar.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "cfc05aad98feb3b6b3e937c8a9bb0f8878fcbf3aa0b60c4e09b0138807843aa1",
+      "old": "badec29633537d041db0caa31bd22a688c1169e9d599d3407ec05f1310f6ae41"
+    },
+    "addons/wut_me_academic/academic.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "6210325bc7c3f22f8129730913982bd6e389af23389102bca6f55ab1824a6573",
+      "old": "9742fec49a35ba83d7cde67d9c89fb603946df6fbdda3fc4f3973f567460ae2e"
+    },
+    "addons/wut_me_academic/academic_ME leaf camphor.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "0acaad37925b0b6e05f42f20b4fd76581b5d19d0eaa834644d3a9db01959356f",
+      "old": "0c6d05a7f872c84007481e31b591315272f9281f0a7553595086762b07d52749"
+    },
+    "addons/wut_me_academic/academic_ME leaf cedar.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "aaacce48da8858870c7e13233740a8ab8b572f67711a30c0d46c538b0b53df5d",
+      "old": "46d07c156c25e09d155ca94d69c67e286bcd06926adc65412dd4d1e03e2c6d1c"
+    },
+    "addons/wut_me_academic/hy01_south_portal.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "54af4c94034b1bfc0e83c61b3a4c30c693a086510589078d1f4d6eaca4e86ee1",
+      "old": "d9d81212d10c10d1542f5c5577140413b79ca0eb17a7d3c154a27eaec5f91923"
+    },
+    "addons/wut_me_academic/wg01.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "1b354306b19e0da566b55e006c598319c6894564e3f56da8646c7c876a2cf2a5",
+      "old": "b0a6aa650f61164e9b34c1526d34226234aaf2bbf03571d1c7cb9f0164dc77f4"
+    },
+    "addons/wut_me_arch/arch.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "b042cac0b0e7950f28c098190e31965963e8b2052a505f4c335c89d2b4142127",
+      "old": "09a2e47fc777f75a384be33bb317d45f0c5f0800a19bf4c610c74a822b3c28eb"
+    },
+    "addons/wut_me_forum/forum.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "129f84eafc8dc28d290e8ded82d0dcfd54ac3cee1aaa7b60510703030390d229",
+      "old": "097bc1a82768dde80c95e5cebf9fe208a65be7fc1594d44b050cba017afd8e19"
+    },
+    "addons/wut_me_frontages/east_frontages.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "cb4cad8bf6b74ef922f4b0d7ca4392e7336aef30f666fdb9b7b2e0c390af6a41",
+      "old": "a85f2302385a3105c1f7d78cb24030f5af736247d37e86b83df6947d817493c4"
+    },
+    "addons/wut_me_frontages/east_frontages_ME leaf camphor.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "fbed30e648e97934fdc14609252bdeef71cc37db4a679e347945dee6a3fb1d1d",
+      "old": "f0e5d9f3cc6d0b10f3ded4b56bb11ee3249392671b74c134a0942187d154d3eb"
+    },
+    "addons/wut_me_frontages/east_frontages_ME leaf cedar.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "aeee0f2526884e0f696317284dc9b4bb20002efd37efee06d72e41f64f42a0ae",
+      "old": "52636b9c81ba12db38ff6382dc2bff5517661c42856167c17f47b30b39909c05"
+    },
+    "addons/wut_me_frontages/east_library_south.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "16442249534edb34dc4a2965a28752c1ff1f926455e8550a5f0877184ffa75f2",
+      "old": "0325c9a2f09416804e270fb64718407453016592dc6024abe16ee08b02ecac30"
+    },
+    "addons/wut_me_frontages/me_camphor.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "6820e8a4e0a35fe04ff9569b0cbd02350f74955d4c7d29e67a29c60ecc4c3621",
+      "old": "aa942f4302f8765fc5ebabc1c13ce437cc6710ec59765f3cf7173a58cbd6c427"
+    },
+    "addons/wut_me_frontages/me_cedar.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "60f898a63c70a17ba5c00da33571ffe5cb72b4c56cbe5a8b0859a835236a887d",
+      "old": "e479d34d360c8ce0ed41e4b29ec6d847cafc640b06deb036bbd1ef2b83c04951"
+    },
+    "addons/wut_me_labs/labs.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "77ec15b219ba6cf86807b59338e9b6141bece03569700462506bee6826c323ac",
+      "old": "43f64afac7836eef41b8d4716d228a6cb5cf90e9b24ece82ef2d782a06cf981f"
+    },
+    "addons/wut_me_qiushi/north_glass.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "4d555444532fe67f5f445797edff971d2ec360ef3ece9114fcb8f8a41e7176e8",
+      "old": "95b791ec4f803383b0e844fae63a4c9d2985e6b7b5b03485fe0ca97fa30bab6e"
+    },
+    "addons/wut_me_qiushi/qiushi.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "47a9086eadbf0f89cc6562a60e11edbe42e8da2a0072bb50e907871e92b3afc2",
+      "old": "3936ed1b80e25ae0880d69144bb4d89ac82b358ff64c21f14157fb5f40fefa70"
+    },
+    "addons/wut_me_qiushi/qiushi_ME leaf camphor.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "a5ef4ec428bc1648644bdd9b9712194e732d13904a089c28eaf6d73223f88ec2",
+      "old": "ca5d2375e6a5313bde4cc4fcf8180589900eb26b89fbb37f500c20977902417a"
+    },
+    "addons/wut_me_qiushi/qiushi_ME leaf cedar.png.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "6d1e3e3a8a9f1d95fea2393616bdf9cb14f58040458c86d7f950962cccbd9395",
+      "old": "93b9991e8403532ed36b1e6a24af929bee561499d860a961763b8371fc75307f"
+    },
+    "addons/wut_mw_gdl/spectrum.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "69ad49691c389e7698adbf741b9e764ff82cba201de44a43000507b0df3ce24a",
+      "old": "1de8b779b339b32d8fb305ba228e55774cd8895d738666a5a8d2f0aaf9472b0c"
+    },
+    "addons/wut_mw_hall/echo.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "8e38af47d5c79f3135f8f3070a60a85a61d157c43f3dce2d10090a6ebbd62e93",
+      "old": "2665cd916fe8d0a093cdc5e7da99055f77c1ae9a53beebadfb3dcbf86b806125"
+    },
+    "addons/wut_mw_library/mw_civic.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "c3d247f19391dc568721e9c6bd4af2e5a2a67bf35818b2162d09d1dd3bc89098",
+      "old": "c52932dc73343c5604ecc2b26fcfbc0fbb3e86d90f20adbcbf283f69d2a7eb06"
+    },
+    "addons/wut_mw_library/mw_detail.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "93b624364a6617835fcdc670c539fc098e1d25b6152286aea178f3869f0e620d",
+      "old": "06e36903198a5199a9f0cf1ba5299ded039c508f3b6643117eae5722b12716da"
+    },
+    "addons/wut_mw_luoying/blossom.svg.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "9227ae2fa66b14f7e409805fc3f1c86e905eec54063dc6c035fb6f5f89246559",
+      "old": "a2ee96ec2bbfaecac312549e4f417d8ef55ea9b5aa9504d305971d2fc8dd20a0"
+    },
+    "addons/wut_mw_luoying/north_mass.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "d3ce73d43214c13336aa2de67d6e855df03e6dcd397c7a4a199c5d78fa3bce51",
+      "old": "99add91f3ca2fedb4baf8516de99eba07b79f57947857a71c82e47674afc4e28"
+    },
+    "addons/wut_mw_luoying/verge.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "ca2389b4ee48427c9f140efd2a25d65d77085d63c0560774cc3b5e08d4d74cff",
+      "old": "b315547c4153a34fce2712bf3b75100fc8822cbd88b456d69155aaa1b7a08b90"
+    },
+    "addons/wut_mw_w03/reading.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "ba38000f7219fefe85b09d7938d736b04ba7c4c26072149cc53f2959a83bdd6e",
+      "old": "a2d5fab1f046704d69f21127c2b3473e21321eb11a075bf91b725d17caa5c066"
+    },
+    "addons/wut_mw_w04/yifu_body_w04.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "a5edf0ae4a0da80e1e0d723aaee2edae859aeadf8fd552052a8ca84a2891309d",
+      "old": "7cfc0878b70b570f8371e64d664efe7131e3eb3827bcca54653c8dbe783bc2dd"
+    },
+    "addons/wut_mw_w04/yifu_fittings_w04.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "0805766d385b30ba4d465c127b43a2b1feadf2aa2a8dcc2083838d2d21553360",
+      "old": "a02efbd7ce36e6e0d04994ff0ca02631fc3ec0d52ee0637ed1ec0e7280b39003"
+    },
+    "addons/wut_mw_yifu/yifu_body.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "3d71c7bcea06bb7e0c8192bef31f7bf30868482b445c0817760ce198f2f18a9b",
+      "old": "4c0951a7666c0b5997227620b8317ea6b7361ff5b8383908e94e922af70bd3ba"
+    },
+    "addons/wut_mw_yifu/yifu_fittings.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "28b089d518667e9af0c3a6ba2c2cdb9d9395a37001d2ca8e5f67e83065dffb2e",
+      "old": "4f19a9b556be52b52ea941ee198d570de27efad4357fd36dccfccb877c27b7c7"
+    },
+    "addons/wut_mw_yifu/yifu_neighbours.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "64d7412872d66261ea076bc42f7183c8c873b1e377d39d2fefad9a86a21a27ac",
+      "old": "14ff011d896cdbe4d386606e7653f6cfd598578a653f8e49c2b3e3aea832b2ec"
+    },
+    "addons/wut_mw_yifu/yifu_park.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "c9cda612b7099a782b5088872523064af564db52633a4af03753225f3a193b2d",
+      "old": "818458921812d29c46e80d70993b1d4411e34ab771618d34ef9f30f1db742d0b"
+    },
+    "addons/wut_mw_yifu/yifu_street.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "aa4c490f1357704fa4f4d91a9ea9e967e1abc6622ecc6a2dd85f9a15e134b3d6",
+      "old": "2f4c06ef482819c70a9f9d69b6b671cbc2943dd9a4fe9b9c163e8fcc09380776"
+    },
+    "addons/wut_nn/boulevard.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "8d7cd74589275a989672888d3fabce8f636815efd8c879283fce4531b919fc20",
+      "old": "99331b80ce023e50a25c000c843d8a2a62fee5723d540a59e0ceff97c3ff294f"
+    },
+    "addons/wut_nn/edges.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "9d38febe8c1e488ccad88210bbbe0d1351c7ad16fa13af56b52b7959add4fb52",
+      "old": "fe8a6d43d144a9a09007f6c2a2460f78da71f7ce8d4ef095bbc784d079881c2f"
+    },
+    "addons/wut_nn/inn.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "3f35cba2d52fc4857a673f78406e97f9ff57e530ad5f52195b80271b0cbb11c5",
+      "old": "4b82af407a80e5db48d0bbe93a81f70502bddef6aa9ba0412840930a2c02f509"
+    },
+    "addons/wut_nn/north.svg.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "3528ec2e4bd981de8e459cf00e50b08ee455de7f9c993ce53054330e68e902be",
+      "old": "ef4449ec94640bf42d8de6638e0261546f3e43626829e9a2552a159ea69ef67b"
+    },
+    "art/site/architecture_n03.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "29d94575f4c82835aad34f37e4c9c8aa94d8b44fe4b178910f8a5ed08fc21efc",
+      "old": "26a5ea0af829d8f8822bc00790f769f0e93902ddab23826b8b2cc00589c7f35d"
+    },
+    "art/site/boxue_gardens.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "6842a858ee9fe2c900ae99e71c1b9e267cc42e82d09cb42bb3a477270f0eb39e",
+      "old": "d6e908f92403b1a4e4fe164306c6eb34c31cd3dac559907a358ee36e58720102"
+    },
+    "art/site/boxue_library.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "924b132a8cae10c79508e3f8128c0640b2b7ab09721daf678ed98e49436d24e8",
+      "old": "01bc19490ecf22765ec8c05c9554d8aa5b784178662936bfa09ac6926b3abf62"
+    },
+    "art/site/boxue_teaching.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "ca3e65d6a2307cd25f07765d0c83bb08cb5602dce802a2ba1f67a3d49d57b5d4",
+      "old": "138e4abb1e9e73d0d39fedd0f64896243ca3fa1081f4066c2c01c008af9fa9af"
+    },
+    "art/site/huiyuan.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "6b0a4f95bfdf9689615980a77fa8b234a982a1f422a38e8d227720a88e93c6a6",
+      "old": "7d7fac1cc9456688559a3d559d0249088e205df059d0882149c459c23c74dc3b"
+    },
+    "art/site/longyun.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "a202f5f134c7e61f0451dfd465b80b9c3474bdb52c9c129a9951c5639f716933",
+      "old": "82be0900b11fe41e9b9da7ce6c0b533103e4ebc15624ca49d97ddb6674c9ee10"
+    },
+    "art/site/mw_civic.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "fc704f8e5f9cb82e8eef783a0d5eafffa77a54b33e3ecd67a5a4c7c4c384a68b",
+      "old": "28c8f66840ecc45327f5bcd37261b03ae5a2a01bd418290f04d36471570cfd76"
+    },
+    "art/site/mw_detail.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "bdcb3c0c9fbd11b0a713a97ead06b0a35b7502f431bcfa39dca5a93919347800",
+      "old": "a56417caeee77e79923e98bb33696f0362ffe36388aff45a40f18d2b0dea18dd"
+    },
+    "art/site/mw_routes.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "11bc7b1bcf3a829137d7d177b19db6c20b488041aae40484007b139a2de312df",
+      "old": "7644f0d8d8970b97ab682997d1d6d0d5d1dc9289f201b975cfe5c8f048dd86d4"
+    },
+    "art/site/nanhu_arena.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "481110608646cacb153ecfce4ad4fe3585a6f292e102f060bf25702827f3faed",
+      "old": "7e0778018f558ed11a12ba324ca1c62a4ddd06574190f09933f69925c335dedf"
+    },
+    "art/site/nanhu_civil.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "31cce3223367a2c50f4fc2c165481ccdbe4426e748d4b3c7f8a140d31d570a6b",
+      "old": "271a22d41cc2f526c845bec53081c7a9dda27de6619435b41f08587f4b9354d1"
+    },
+    "art/site/nanhu_courts.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "e3299c8c2e71cc7127e788a246c52fb0b572d48a206198bd15fcbf83e8ee6e62",
+      "old": "6ffadcb0aa5f28dd5383f304e2403c79da7d591fa4eaab814c5ca489ab94d545"
+    },
+    "art/site/nanhu_deck.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "8cb521350a0a2c697c7bd405b9277246661f874a93a80396c3597fcf25dcb0a5",
+      "old": "6439601d65cecdc12600db0f7895897e3095ab02108fdf204e922a44bf5b3800"
+    },
+    "art/site/nanhu_east_avenue.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "2ca06d4633a352f22b06aab062f9d79ad4f0a309c3221e0ae2ec68ea90eb364c",
+      "old": "1f20b6d460b7695759e3bdb287cd9f9e28204d98157c733ef72c5e0081053e6d"
+    },
+    "art/site/nanhu_garden.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "c7c77c4fedb2b015b8a562da76918a2627cf0b6fa7d4102296e894b3d13681c7",
+      "old": "be7780322dd70af311db9da6c743e40068ea0f516d672c632d8c7de8ee7b4292"
+    },
+    "art/site/nanhu_gate.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "f2c82f41b151d6c4abf9c438e972c6b009dd118441f8158eb06e65e0e501bdcc",
+      "old": "5bbd4a235423f21d541c8effe38c1d27f2b1ece3e28616508d295acdf3c772d8"
+    },
+    "art/site/nanhu_ground.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "ce1890d76751e0051d41a4dcc64f4e7438b4db99699bdee9b50fa4d5136198f8",
+      "old": "b47ff55bb461470ae2f56d48a1a6207d9f45e925dcddc49cb799d9c0603203a4"
+    },
+    "art/site/nanhu_link.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "aa505cac754a77378a6c14e9de66c309ffd565462d044154f66482da8cc4e5af",
+      "old": "314f93964981bafca4690b1bf84ca7d67cec11e08c26dbe9094b58e05a297f5b"
+    },
+    "art/site/nanhu_natatorium.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "8e18b218f9008f0439b030e7e752f0cad1d02082cc600f7fbd4a755d6469a6e4",
+      "old": "e7bc91cba9fd56c620a5ef10110cced29b8e5a9c83cf2b4558d5766fd3510c2d"
+    },
+    "art/site/nanhu_science.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "33033602bbd5c62bec989c447bbba2f6f2fa78f2335f860d9ad4f8071a7614e6",
+      "old": "d8eb4eb8958f35884ed6c0e925e463f880e562ec6023f5bd2d21ec69be27a5d9"
+    },
+    "art/site/nanhu_sports_avenue.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "c473e9c6d94a92d9a7c424457a0354800ad84eb9e1a5fc5559c57e8309af3812",
+      "old": "25a0179f5569f19c0db302fe24ebd9685ab9128640a5255caafa77f74c5baea7"
+    },
+    "art/site/nanhu_stand_east.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "8b152bbff1faee7dd882009f31f1fa57de447f6e30e47d1b422654a34a02465e",
+      "old": "2d43862dcfbaf7bf8aa4720b1733947ccddec8213e138f47f200a22efb39e1d1"
+    },
+    "art/site/nanhu_stand_west.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "5c1b5202cdc98ba4a04e6849c2cdd742775c50ae95f166ebf78721d4d9aa759e",
+      "old": "e5a8da8b91b33adaf30227501dfea11aaf2e2dd4f1538703b5fda8771774420f"
+    },
+    "art/site/nanhu_study.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "d1fb52bd774574ede679a5555a606c5a1c75174a6a865ed678a9db29bd08ecca",
+      "old": "7265eba9c34cd7a1cb81ba37bf76bf33f49ee1f67802b0a37eb2d564f233e2de"
+    },
+    "art/site/nanhu_track.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "15eb17ad1144a84f04b08fcb0feccc619dab052553a0995d4fc254e0f1e20d3d",
+      "old": "2a1b2bf0493c0c0d0c02d4f3cb67b4f44551d4c5d781f7ab390d17e37ded7d24"
+    },
+    "art/site/yueyuan.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "6d5796b07ecf642abeff1197708cf32ca98bb24785397d94f45cf0bf4bb50c7c",
+      "old": "32f75214d8cbfd003af9cc82e2124e1de49c440fbd1f7da0fc14c7c48e2be4ba"
+    },
+    "art/site/zhiyuan_court.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "925f77a518134c39b91cba67c6f6896e42db514e479e36c3ef8ebf410e92cb62",
+      "old": "d19a2df9f5abf9d5bb62dfe108aa98f564a5d8bdc2386a71a31d441092637996"
+    },
+    "art/site/zhiyuan_halls.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "1516b4a1f30881427eca1f12138a651cdb67aa4e9cecc81ed3608a172129d530",
+      "old": "1f12824ad5221cef5b5bc87ffcff12f850260c37c66fd7122fc004e3059a14bd"
+    },
+    "art/site/zhiyuan_north.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "0c292d26da3960d82f0d6bea7567ecc25472bfce9d7e1e5555ff9759eab2ef8e",
+      "old": "031aa9e74e87c81a6470d94be11c7e2984ed9b9ebccbdb5d0d957435e84bbd53"
+    },
+    "art/site/zhiyuan_sport.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "7ae7de8f888ee109b5ec665ab906826a0c4e609aec718b62846c3548f24d44ae",
+      "old": "0e9c7d44a2ea49cbb91f00d5e07e4c92151d4c9d489b678fab1d19c7b580bc2a"
+    },
+    "art/site/zhuoyuan.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "b50a11bec7c0de3f2569d6405429e93d30991239b21b74efa699c7599fc88c4c",
+      "old": "90a09a028013abb965822ce288f378f0b41e32c4f6570e18ba4e43bab3c5bb48"
+    },
+    "cast/qiao_yue.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "d125b94e53615099293922e177377102eb07e20ce819b167d238e81b5c0ddf59",
+      "old": "b2cea56f993a28603848f721bf1e25a12854c1f6e0050fe0f01aa631d9f50d7c"
+    },
+    "cast/shen_ke.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "40c14c60c46cbb44a83358a1d817e80858c7f4f4fc9f3d088b905834cf99d519",
+      "old": "2105e4a32b77bccf0b9629417e41954152a009fded12546facab44644be0f2a6"
+    },
+    "cast/xu_miao.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "25c0dc423e93e7e807acf4a00db986caf87212f501a7fcc2fa3dbae9436e8039",
+      "old": "b76eec5f0678247d4d8edae1b9982855114f348e698dba80e291cc50e477c9d4"
+    },
+    "ui/athletics.svg.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "b6a88469d610ec91068b3b05a80a92fdc8de01e614cc6766f4320e23f1ebe205",
+      "old": "e9cace3f96283fbcda882b0e392a0c46ec73a54c5a8c81a75f7bd5643b2aeb17"
+    },
+    "ui/boxue.svg.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "6575bb9eac106da6248ba8aa14ebed7024c51a6e5e112a3fd9c2d81bd0e2e1f4",
+      "old": "b06b49acad47f811bdd84472c4103054516331c5245cbe5504a78e923aca2abb"
+    },
+    "ui/huiyuan.svg.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "4ee148bc060324affed7ebea364f142ec666fc1ee42a5c221268d550f7bc7fe0",
+      "old": "e76fcd2c55e509341a635d31e207fbbbe1783769952d201ec5dd5e1c6082df69"
+    },
+    "ui/link.svg.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "caa785ab1a260ecf7954ed3a95a3cd5ef783d17c1820f276e2737d8289cdb321",
+      "old": "cf7a6e301dd28d2a3b3233d14bb01eedbe6351acbc14581a5b7e6c858cd9e91d"
+    },
+    "ui/southeast.svg.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "f08f0a8a99e81540fb85ca0496ffa10eaac51fe86303f46a41a6435b067a144c",
+      "old": "7abc3198538f5e45045b9584af4b6cb99e1197a64dd7453f880f57dcc31cf0eb"
+    },
+    "ui/zhiyuan.svg.import": {
+      "extra": [
+        "compress/high_quality_mode=0",
+        "mipmaps/preserve_alpha_test_coverage=false",
+        "mipmaps/alpha_test_threshold=0.5"
+      ],
+      "new": "e9e7f3963793215383f6125ea695da51d60dda0ad9f3130029899dcf34195337",
+      "old": "2d5775928e0714ebc6ffbac2e1f28a98079aa7dab0aa51605d97d0ba13ffffa3"
+    },
+    "yujiatou/central_main_y03.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "e5c7805fa6f4835c52a7f010ee5ad7b8c3b44db2842e8d2d1caca642bdaf8e94",
+      "old": "7f03230bb9cf27a344f23d00f032bb185e3e3e384658852cddf1b0b8798c654c"
+    },
+    "yujiatou/central_main_y03b.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "e294a902ed7eecf64f885fefe92c0ce72e11e72459f3a20f4d79911ce6d68ac9",
+      "old": "3ee9ee2a7d96a078f13d1e9ee9c0b305ddd9f0fbf0186a73b74c3f4eb503a58a"
+    },
+    "yujiatou/central_main_y03r.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "eae641262ea8e173d3fce40fb967b0290ffe01ce46bcbaff8c9d183e9e8a59c8",
+      "old": "a422ab0c213bc6dd9e2947423ff7e6046860a31122e5ed49778ff0f851fa2956"
+    },
+    "yujiatou/courts.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "6fb5a12f991429429eb0c8134b681d777a4ef4594a14eb97d797974e5e64c7c2",
+      "old": "8b85c838f97602fdf33d4a2718d7e032b04b5210429baf3fe630d173118bc5c9"
+    },
+    "yujiatou/portico.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "1a9d0acccf78314b68cd538b60dec69d27eef9786badcb71cc86bea14627b835",
+      "old": "11312a81c3fc4c144c0ba5e3be775eea3efb12717cb928f6696d8250c12e31b7"
+    },
+    "yujiatou/w158669493.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "4b16672b82d6c330c25ac1a7892cd7b85f5474ed1fd9d42f7ae096d3499fdeaa",
+      "old": "158f96571f008b186f27b0f0357baa0efeecf4c4dda7d9208b4a00ec0a2ee17e"
+    },
+    "yujiatou/w158670841.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "65352ca3e53c64c21206a76cf281f6180185354a8813b42b18c5dd8523a056aa",
+      "old": "cbaab59c0a0e21fc560c62ca78ee3cdab9166ed3da72222542ef473f5dab6534"
+    },
+    "yujiatou/w158671112.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "bd0ba63a3c84286f9432c3d7151b05f7f953097f112e121b6b76f9993fb995aa",
+      "old": "10a701ac6ca3f7885e3643ece3f338f636456a4736e889cedecf192b1b5092cc"
+    },
+    "yujiatou/w158671113.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "4110da05e2a7c1af1ff92a7ade74c1fda204b8f6538e16b8620ad952336d33dc",
+      "old": "e8310130ae8131e49fe20dbd185c0af0ee39c05ae141837977fd6841d12bad5f"
+    },
+    "yujiatou/w158671401.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "16cd5057be2aa796aa8e7e61706b47e0707c2edbfad5146fbb1e344de645452d",
+      "old": "ad91b46ded5fb297ffc5d2c9b85aed171a87de722574bd131bdabda123197bd1"
+    },
+    "yujiatou/w158686912.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "e2de8f4eecec9bdec5253be12b176cda409d7e1b86963c2c1959a51b608b07b5",
+      "old": "8fb8b5b3c81f32000033525cb1d8bd9adf9d0fabe1ced0c817e071e56f7f8255"
+    },
+    "yujiatou/w158686916.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "41c607c9db301e281a98d82fb9e8c8d277e7cb40af05c8b28bb758ac35195f19",
+      "old": "ead7fc82e7f2921032f49910c0853ec5c5090f5257e920cdff8319c9f246afa2"
+    },
+    "yujiatou/w158686950.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "e5f9fe31148c2badf9d77673d74c33699797b1c1375e1aa13967dbfb2ac80635",
+      "old": "892c110e79e72855757fd676eaed960780357177e785f0ab12baac99c314e433"
+    },
+    "yujiatou/w158686986.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "31a39f2ec77b4c458dd4652ab0646ae62cbfb241505384ede30dcb63eae1bbca",
+      "old": "1d5c61821b28df4eb8550246a50fcbba0235e9d092f19d2b729daa87c03ba723"
+    },
+    "yujiatou/w158687007.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "959ec3297d88c6e5dd824645550badcc51bc3755a3c98b8f1aa7ce74f31d176b",
+      "old": "fbf812811d24c804699b196b8c2b57ca928217e8238ebf8bc41cfc0a23b4886c"
+    },
+    "yujiatou/w158688152.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "8d28cb65282ce9f22325399515884a41f9c04d4e0eeba30094449ec388c751c3",
+      "old": "05bbd20a7fc8b2daecd626c82e909d0842d68d84147803567c3690babd847c0f"
+    },
+    "yujiatou_north/guide_post.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "76bf640ef787c7923f2c3b8067df6621173e425ab95647e915d7ab64261b91f3",
+      "old": "85a4e2c0cd7526d2aed967bffd32eab122fd8662d5c3f375572ac01fd46d38d0"
+    },
+    "yujiatou_north/landscape.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "b4dd3a83046815afb150479a9f392cc0f8e55f847b1909f069f65df5c60f6b42",
+      "old": "227251522f98d40017b31d8fba811c4576d7907179e314aaff500ae116844ffe"
+    },
+    "yujiatou_north/lotus_0.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "51352ec9891d60bc85cfbc40458473f2c1988658893c6545c94b9df540579f91",
+      "old": "5b0ef88654a5e22b0f2274ef9e97b36a23eb2bb73a36d810acdcc28bbdb809d8"
+    },
+    "yujiatou_north/lotus_1.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "25f1ad2a0afe3c1d8b816cb91d8da166c0baf5a3476e56a4db5108adcaa104cf",
+      "old": "393fa76b34dcc8cb29c6c42a2dead619916430dd527420e762e2e90c25ed00a3"
+    },
+    "yujiatou_north/lotus_2.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "f69f96e8fdb898c4b2ef4f85a6f1050f2c89008f8e340cb4abacf5798ae2b465",
+      "old": "7c6feed055b5300bf06e1823cdaaa4f8c319d76b7e432ae7ec009e8e5d28ad45"
+    },
+    "yujiatou_north/lotus_3.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "05cdf762001321d22adf3b730ce22ebbe9b5918159e9e9e74d181233dab570e4",
+      "old": "ca91e127d23847708236bf6c28f442fdfeb2e3b2fa0cb880bc02223d1ea966a5"
+    },
+    "yujiatou_north/reed.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "abd6b4b2528e460585cbd308c06737d785df6df0657f8be4249efd643d210a44",
+      "old": "2f16e82c793ff71cb97ba047a77fced290cd21e3f76e8057ddd60d8d9dc7d3ac"
+    },
+    "yujiatou_north/w158666499_bank.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "11fdb650c23621a37b7af1d70126c8930dc67d553cf1badedbce302d5e5fc203",
+      "old": "8e508488dae64ae45a21fb3af67839246bfbb383b1ae5d9a99d7dbe81f02c7db"
+    },
+    "yujiatou_north/w158666499_water.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "a38f4b27aa7880dd527d8e3ab4d355593913deb0c0122ebc69ffec284c162291",
+      "old": "0ba41c60a6506dbfdedcfd7cb722c04482a0ec077127070cee77d2cd92488724"
+    },
+    "yujiatou_north/w158670063.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "0a59dc744b120f9cb20cd60d119161bbdaff1b5c5cb962b0311aca7b644f6173",
+      "old": "46e706a7c795934b31259e6fbe25380c9db19d6447a1ed2ee4d8c36ebf5faaef"
+    },
+    "yujiatou_north/w158670145.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "27789a0fa1f5a71706c419325c7418c5e5515d98dd01f4369ac368d5821a15bf",
+      "old": "f0c5901e6f0b7af9ec3ba733ded9958d32bd22da574a29e58e4b0152cfe2bc69"
+    },
+    "yujiatou_north/w158670225.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "86205bf7333e42fe08f4807f9faa81ee0e680a24d4cd2e719ebc481b175cd235",
+      "old": "ffaf951855d4598df1243e98c70995f01508e44dfc91dd2f70a076c6be6d0fa2"
+    },
+    "yujiatou_north/w158670383.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "98dfcdbdce63407ddb50fbe55c104ad03287ecce5c660a425e3f5f37ffdd9c9d",
+      "old": "5ab8f5cd54e630d7a4752ec25267155ac0fcd83742084e5f9d334c459dbd5298"
+    },
+    "yujiatou_north/w158670513.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "f0a5458e879250b2c3ddf35f674c889c9baa8940f2e309ad4a5f46bde3e4c2ee",
+      "old": "0200e1d7a57cde221f43e46b65a392b03a4f15069809679a829e4ef0e9af3d52"
+    },
+    "yujiatou_north/w158671256_bank.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "057262d8b3befab2bcb38b8862a70cc1fc76059ac86e850727298efb5fd118f7",
+      "old": "0a299b3277da0605ac7b5d7b777778e49ed681223192a80df65a8648f518f076"
+    },
+    "yujiatou_north/w158671256_water.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "d9439bfc8140593496acd04ea2966c96fe5603b8ba5a66c0ecd9115748d7feab",
+      "old": "ca1af3b0bd0ce03eab3c8610acad40045f9b5e13e9f13b5421d0ac06a2a54b5d"
+    },
+    "yujiatou_north/w158672542.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "1db504ca39fab33d361434e2ae9fec91af56e554b766d1ddc3d131c72e5cda32",
+      "old": "bedefddd5371a45a687947d366fa16bf32cb0a31cfe1668a724cd6f7a3f5487d"
+    },
+    "yujiatou_north/w158672759.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "f09673e4cefc12b5c6fab31eebc33144d866bf5b58b49d282b7738416a189a40",
+      "old": "cd0737622b9a2c63d169b1404897b3d8df57a1aaa8bd92eedef4029d302c6cb6"
+    },
+    "yujiatou_north/w158672903.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "ffe39b54cdbeda320ec0206562384e43b8ff632a1e11b47497546419f86f752f",
+      "old": "daa2583ffb890c8cd23e273101d66c60c7d7b1fe70fd244c3c27486316ffd7af"
+    },
+    "yujiatou_north/w158673477.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "2985acd9a98840bedc8d5559bb2fbe0cde549f88f6f6c3ebe00363dcb850dc37",
+      "old": "f06f1a5078c5a896497868bcbeedf06fdacafca1fedb2d5d3d9286aa4c99c901"
+    },
+    "yujiatou_north/w158673874.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "bbb262c11cb5d7a9b0c0b4080031a34ff8ae07ddf98b766593a86a8daf867aef",
+      "old": "7673c08a1ccf8c73fe6efd33dffc20fbdb465fa5d03e6185c2b95ba0253109be"
+    },
+    "yujiatou_north/w158677093.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "edc375796162fe359b8a3c6d8663ad816a9c13f13bf190136ced1a73c76c5865",
+      "old": "20522238b8d1b142850f0b447b90e1b3e84dbde09e686b124aedcf88a5c0d56d"
+    },
+    "yujiatou_north/w158684768.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "b3c9a132b35ff3ab4a35afa70204e431f9e236509636843e76fde4599b5dcc9b",
+      "old": "f77c08fe1fd4db54c56bbd268783a114966909854a5fc8101de8cb83de5e6e5f"
+    },
+    "yujiatou_north/w158685077.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "11c4bd7dd442ca89b509f7f2c4946fd29416a8c09d6c984390b37bfcf81b32d5",
+      "old": "769224c1d32ae0bfc531c589a29274a184e401b1a13a40c214f227985252498a"
+    },
+    "yujiatou_north/w158685127.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "1aee99cebf58bbe868384ddb94396e7ff594ab2f675f1074c5ff685e7f08a257",
+      "old": "900885ac5ec9a9699e0d72fed2a9cb0d07207181e8bf8289af55e25c746abda3"
+    },
+    "yujiatou_north/w158685988.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "af0849ba525262a71eca41ad1f787b6a80868f84e67a6d3e0cf6ccadcf7c9485",
+      "old": "1ea5f94d58b06406f7297baa85c4432ab7c9e52991e3b05f248b3b8b0e3f29f9"
+    },
+    "yujiatou_north/w158687206.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "5575a1e95691f34b9ae4fefb2ccb65c8de3bc23e124a47c756c4996a818cf4f4",
+      "old": "bf4bd28cc49947e00b289d076685a4c63b4bdc0bc5355e9073c7dd1f00eafd1d"
+    },
+    "yujiatou_north/w158687391.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "9f13ccc8eecb8dbc626d086c8afa47dc7ca9d3935d52b6409382daff4bcd22a0",
+      "old": "0a7424e3a522574353be07078d0291a41fd836355cc5a1a4c3112e0c0c0fc89a"
+    },
+    "yujiatou_north/w173128326.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "8cb0d7bd4f50ea612dc582d3959d004f9d661771f4ecfee1d0d6692e5cabb6e2",
+      "old": "45f2af6e20948e984c73f5bdd56b184732de96ab41ac6b9da79954ec432c0ffa"
+    },
+    "yujiatou_north/w377954899.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "156918deb4428c56010908ce1f62faf09a8a258c8291fe00cebdfe27a6d2d469",
+      "old": "5fcaf560d4bdb6f9479894817af0ad7964f8de170d0393b45ad183f6763d8563"
+    },
+    "yujiatou_north/w377954900.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "206ee0744d20c524d575cbc08f459bf4420c44ced70e9eb3a5485c871a01c5c8",
+      "old": "b7a917150970f01c03288a99646f596fefad419cbe9be6a8029e7aaa5f2a5dd6"
+    },
+    "yujiatou_north/w377954901.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "0c0649a96bf3a81a1274a59d5e57f8482966ec83d9ce1bb724b187c81e07bb0e",
+      "old": "6e0d01e0725f879272af7345cd32646d858b91ad527f35e7a4b2888d900ccb61"
+    },
+    "yujiatou_north/w377954902.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "5809cbbc6ee7b9f2332d429dd954dbfccac369ba4363fd86f4f6fc7caf00ce46",
+      "old": "9009ba9699b10f100e528d77ad907f08cf52d4fc0af5aa1daef56d17074d6136"
+    },
+    "yujiatou_north/w377954903.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "b1e57343badb57667eacbd294ab06d788409afd51ffd50db3bfb6dc3195a9ffd",
+      "old": "6351013dee1c2929fb34ed06a9f9a4fd210498d1db0acad6c15e6670e68ac2ab"
+    },
+    "yujiatou_north/w377954904.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "7a533e12b92145fc3a3c8caf2b17d66fcaa7e2d214c5b5451b2232143a4345cc",
+      "old": "e46f8ced840befaf15962f13e1c1408194fa19bc0f29c1c0b5fe128588ac85b3"
+    },
+    "yujiatou_north/w377954905.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "926ff0d7861a0343ec3bfdd2bc461643472b56f0bab0981a47075e135a5a0743",
+      "old": "b982391c89197584569a16b344cd7fe7fb055948236aa8f86117cdd611e1c6df"
+    },
+    "yujiatou_north/w377954906.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "77d2e4c5337356ded77dfb89b447ee385d74480fc859bc3d23ca8b40eb5039f1",
+      "old": "7f6778c8d61447a926de0041037a8baac49d20bc0234a9074345808cba2b38ae"
+    },
+    "yujiatou_north/w377954907.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "b8de6df295ead81ccfbbca9f92e70ff85ecaebe304c070212b4689f209883e29",
+      "old": "d8157d33e9312c961ef0730318aacb1e71aeae3e6e39a063203e42419d821aab"
+    },
+    "yujiatou_north/w377957270.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "c383720d7fd6a43413c1f7a36cddffe3ab7489fc91a2eeb84b55b7eb3077c39c",
+      "old": "92005baffee7f2ac39545eb56ef103e002b7ff73739ababc3558120c31a32631"
+    },
+    "yujiatou_north/w377978483.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "360e3c8fad8168c91ae30f9cda722f0b56cec4d1786c76117f0faf411c23b94a",
+      "old": "29559e54a2c4c978d8780400d4c4efb79d5cebeae86be6d4a0a6ecd1f284e15e"
+    },
+    "yujiatou_north/w377978485.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "35853919e9fa41dc04a7215da3400ab73d827774a48b37e4fad1a3ba455b7ef5",
+      "old": "2c4b01a8e26ba185c61c6f28b7b862b8d02643ed2c772144bae6e010b93b923e"
+    },
+    "yujiatou_north/w377978490.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "5c1d413bee9aba43bd81068f6bedd6d6dcc2f0cd55608149a32b3ca772a09070",
+      "old": "563f9b1a20fa6bc420df28f74891af31b3f08af8fe986e2f190fdfd487732896"
+    },
+    "yujiatou_north/w377982269.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "88f04f19477ccc5123c4792fe6bced00b3a36f49895a750da9d8da631e43910c",
+      "old": "d2280c3b5239964eb3df5a68c6e91d0318dc65406a93305099b6924093e0743c"
+    },
+    "yujiatou_north/w55211814_bank.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "cd19fb56db6dd381fb4704df885e0c2860823bfba45636a99c2aa27a584ac1d8",
+      "old": "439b72b5d9e264447d58d4ed481eb7aa6bd075b1b2172d1ff679e65535fb535b"
+    },
+    "yujiatou_north/w55211814_water.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "03e5bee9e9d26e4c84d6ceed2e3be7970eb64035eb3faf97bbf30fc6d1e1e8a5",
+      "old": "58ff2c168271cd019665e66919367797dbc7d071fa6fc5890eef30c62c341642"
+    },
+    "yujiatou_south/arterial_viaduct.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "f5bd1d1f64878524cce5d5f0dc56c0817d79a7b1e8cbba8174664bdcb9a1220e",
+      "old": "95c83acdfe4a8ca5eaa8a6b9c16fc059f81b2c74f746f1f65e570ceec007fa0c"
+    },
+    "yujiatou_south/context_00.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "bdcb85eacbb36edb355756e2236f65352e27eaeed36c75df76ea95efe9854292",
+      "old": "ef88f5a724407529069d101bbe0a59a86e121e5e6e97a27c601784ca85cc4817"
+    },
+    "yujiatou_south/context_01.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "500c567d8b31b7bc1b1418e047314a815ac4110125d14da569fcd4d8a195805b",
+      "old": "ce2e86e9ab33ca28f8e4fe3cd12f041fd79991ccc35d17c5b2b620de41531b65"
+    },
+    "yujiatou_south/context_02.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "a6e1f25e66aaaf9ca27a18c1b28dc0b811253666683ebb5f08a6cbaf27072db3",
+      "old": "27a2e9a5f619e7d6080509fbfe19c12fec1fd469e1b7b687af74792a34c40e35"
+    },
+    "yujiatou_south/context_03.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "1ae5c310b1f5fbc2624096de5aed4b7ad27162c8b4310f6f273c803249158a04",
+      "old": "32ec44b149b41fd7009cf11c3e18ef61db38b3455c70cf27ef58ccadb4d682b2"
+    },
+    "yujiatou_south/context_04.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "68d90416176645e5d0e8c4f496919e4452203a60a5f3390e006c2451d5f0d7b9",
+      "old": "6b54e58fdb4d378f699f31bbefd26505f2c0d49edca5d246a4d8c523b4e96eaa"
+    },
+    "yujiatou_south/library_y04.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "e664ff2a50e04f72c34630e3c0259ee7e185bc924b312ef0e2a8c7bb02625eeb",
+      "old": "3ed1d6024355660df96706ea8224697b3bf009232d524a80004008f5f5963bf1"
+    },
+    "yujiatou_south/pedestrian_bridge.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "dc588247cad0d4877715a4dc8a012024fd774b7a5c8d2b25b5b46a5e25824da5",
+      "old": "e4d2a93384b64992b39b726c71b0138c870d87de9ae23e39dc79ff3e58b146ed"
+    },
+    "yujiatou_south/plant_furniture.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "ceedefb457522444c476a93361eb6d804bdec08602c34adef08fdd31988254cd",
+      "old": "89c693f296d330a99251793e3808af2a0a3afd48e2bffeb103fd0226b3998295"
+    },
+    "yujiatou_south/small_cultural_props.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "d0fe769917caec1a75b47f1c78b75837aae46a039bcffdb7f2056098519b5e32",
+      "old": "d90bffb1312591d47ae7786d4107ae73f4e46de5b5ab1c6094bfc662f8aefbff"
+    },
+    "yujiatou_south/streets_south.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "8f4f2ef12bdb1a28c8484ff4953c9d4b51ac51665246763062109df28e1e1574",
+      "old": "7b320f01af6b1f4d8e346f76a267d6d9407eb87ad8f7257a7adade5c0a53592d"
+    },
+    "yujiatou_south/w1216414494.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "ed22c2638000b1353c67a8db8ca3bb5e594c2cd70db1b7253f793dac5162f190",
+      "old": "6ab58c0590a4236709caaf307f73e5002d6b7526aae6145e3113ce3e243b9065"
+    },
+    "yujiatou_south/w158653065.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "050bb7065b84b95aae58dfff3991d366dfa94171461f277f42259a51b612a47e",
+      "old": "d5347c666e0d18e3026a12821ad6db318d78cceabae4130696f503cc0efa4397"
+    },
+    "yujiatou_south/w158654391.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "23ae6085fa7c84d87684dffea6ba5baa7599af1f493b2c4b97b31920f29f5967",
+      "old": "a0349308e5ab3754f3e381c2a2f980301397b2ced925a746b11d3f23656f0ec8"
+    },
+    "yujiatou_south/w158662297.glb.import": {
+      "extra": [
+        "mesh_library/create_categories_from_hierarchy=false"
+      ],
+      "new": "041b0f380aa39e946f4f5ba6a9e8b6a1ec733162107c7abd99fc9094a8d173b1",
+      "old": "915b827e9b548de8745ffbd73f8ad0c526bbaac7c48c5cff0631eba6470e5b34"
+    }
+  }
+}

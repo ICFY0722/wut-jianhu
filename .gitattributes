@@ -1,0 +1,18 @@
+# Baseline source, .import sidecars and JD2W authors are byte-pinned.
+# Preserve their bytes on every platform, including core.autocrlf=true.
+* -text
+*.glb binary
+*.ogg binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.dat binary
+*.otf binary
+*.ttf binary
+*.glb linguist-generated
+*.uid linguist-generated
+*.import linguist-generated
+*.svg linguist-generated
+*.dat linguist-generated
+jd2w/baseline.json linguist-generated
+jd2w/policy.json linguist-generated
