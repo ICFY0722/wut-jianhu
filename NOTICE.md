@@ -9,6 +9,7 @@
 | OpenStreetMap 地图数据及其衍生数据库 | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | Noto 系列字体子集 | [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)，保留对应字体版权声明 |
 | Godot 4.8 标准版及随附组件 | [引擎 MIT 许可](LICENSES/Godot-LICENSE.txt) · [贡献者](LICENSES/Godot-AUTHORS.md) · [第三方声明](LICENSES/Godot-COPYRIGHT.txt) |
+| 免安装包中的 CPython 3.14.11 和随附组件 | [Python Software Foundation License 及第三方声明](https://docs.python.org/3.14/license.html)，原文随包保留在 `Data/runtime/LICENSE.txt` |
 
 第三方权利按其原有许可保留。上表中的项目许可仅适用于本项目有权许可的部分。
 
@@ -26,6 +27,8 @@
 
 ## 运行时与发布包
 
-Windows 试玩包中包含 [Godot Engine 4.8 stable Win64](https://godotengine.org/download/archive/4.8-stable/) 标准版 GUI，使用 [Godot 官方许可](https://godotengine.org/license/)。引擎版本对应 [6b1d9928d](https://github.com/godotengine/godot/tree/6b1d9928daae3867beddb1110a99468b4b09cf34)。Python 由玩家本机提供。
+Windows 试玩包中包含 [Godot Engine 4.8 stable Win64](https://godotengine.org/download/archive/4.8-stable/) 标准版 GUI，使用 [Godot 官方许可](https://godotengine.org/license/)。引擎版本对应 [6b1d9928d](https://github.com/godotengine/godot/tree/6b1d9928daae3867beddb1110a99468b4b09cf34)。
+
+免安装版的 `Jianhu.exe` 为本项目的 MIT 启动器，使用 Windows 的 .NET Framework、游戏自带的浪花图标和鉴主广场实机截图。它调用随包提供的 [CPython 3.14.11 Windows embeddable package (64-bit)](https://www.python.org/downloads/release/python-31411/)。原始发行包中的文件逐字节保留，包括 Python Software Foundation 的版权、许可和 Windows 二进制组件的再分发说明。Microsoft 运行库等第三方文件适用各自的原条款。免安装包内的声明与路线说明位于 `Data/`，从该目录起阅读相对路径。旧版 `Play.cmd` 仍使用玩家本机的 Python。
 
 两个原始源码 ZIP 保持验收时的字节，以便重复校验。历史说明中的 Windows 测试范围以本次发布页的 JD2W-R2 记录为准。再分发请一并保留许可声明、原始地图署名、字体说明和必要的引擎第三方声明。

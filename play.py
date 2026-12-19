@@ -13,6 +13,11 @@ RUNTIME = HOME / 'jd2w'
 INPUT = HOME / 'inputs'
 RECORDS = HOME / 'local'
 TEMP = Path(os.environ.get('LOCALAPPDATA', '.')) / 'Temp'
+# A portable folder can be read-only or shared by several Windows accounts.
+# Store only the per-user lookup record here. Qualifier and session paths are unchanged.
+if Path(sys.executable).resolve() == HOME / 'runtime' / 'python.exe':
+    copy_id = hashlib.sha256(os.path.normcase(str(HOME)).encode('utf8')).hexdigest()[:20]
+    RECORDS = TEMP.parent / 'WUT-Jianhu' / 'JD2W-R2' / copy_id
 RECEIPT = 'jd2w-native-qualification.json'
 PY = [sys.executable, '-I', '-B', '-X', 'utf8']
 PINS = {
@@ -53,7 +58,7 @@ def qualify():
     proof = location(probed.name)
     if not proof.is_file():
         raise RuntimeError('原版探针未产生本机资格。')
-    RECORDS.mkdir(exist_ok=True)
+    RECORDS.mkdir(parents=True, exist_ok=True)
     with (RECORDS / (str(time.time_ns()) + '.txt')).open('x', encoding='ascii') as f:
         f.write(probed.name + ' ' + sha(proof) + '\n')
     return proof

@@ -118,13 +118,13 @@ def bundle_files(inputs, game, bridge):
     return files
 
 
-def build(output, files):
+def build(output, files, *, folder=BUNDLE):
     require(output.suffix.lower() == ".zip", "Output must be a ZIP file")
     checksums = {n: digest(p) for n, p in files.items()}
     output.parent.mkdir(exist_ok=True, parents=True)
     with ZipFile(output, "x") as z:
         for name, path in sorted(files.items()):
-            info = ZipInfo(BUNDLE + "/" + name, (2026, 12, 19, 0, 0, 0))
+            info = ZipInfo(folder + "/" + name, (2026, 12, 19, 0, 0, 0))
             info.create_system = 3
             info.external_attr = 0o100644 << 16
             info.compress_type = ZIP_STORED if path.suffix in (".zip", ".jpg") else ZIP_DEFLATED
@@ -133,7 +133,7 @@ def build(output, files):
     with ZipFile(output) as z:
         require(len(z.infolist()) == len(files), "Bundle contains unexpected entries")
         for name, expected in checksums.items():
-            with z.open(BUNDLE + "/" + name) as src:
+            with z.open(folder + "/" + name) as src:
                 require(file_digest(src, "sha256").hexdigest() == expected, f"Bad copy: {name}")
     print(f"OK: {len(files)} release members\n{digest(output)}  {output.name}")
 
